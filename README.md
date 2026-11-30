@@ -97,6 +97,7 @@
 | [0138-copy-list-with-random-pointer](https://github.com/keshav456mehta/LeetCode/tree/master/0138-copy-list-with-random-pointer) |
 | [0141-linked-list-cycle](https://github.com/keshav456mehta/LeetCode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/keshav456mehta/LeetCode/tree/master/0142-linked-list-cycle-ii) |
+| [0146-lru-cache](https://github.com/keshav456mehta/LeetCode/tree/master/0146-lru-cache) |
 | [0160-intersection-of-two-linked-lists](https://github.com/keshav456mehta/LeetCode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/keshav456mehta/LeetCode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/keshav456mehta/LeetCode/tree/master/0217-contains-duplicate) |
@@ -231,6 +232,7 @@
 | [0141-linked-list-cycle](https://github.com/keshav456mehta/LeetCode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/keshav456mehta/LeetCode/tree/master/0142-linked-list-cycle-ii) |
 | [0143-reorder-list](https://github.com/keshav456mehta/LeetCode/tree/master/0143-reorder-list) |
+| [0146-lru-cache](https://github.com/keshav456mehta/LeetCode/tree/master/0146-lru-cache) |
 | [0148-sort-list](https://github.com/keshav456mehta/LeetCode/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/keshav456mehta/LeetCode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0203-remove-linked-list-elements](https://github.com/keshav456mehta/LeetCode/tree/master/0203-remove-linked-list-elements) |
@@ -521,6 +523,7 @@
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/keshav456mehta/LeetCode/tree/master/0146-lru-cache) |
 | [0155-min-stack](https://github.com/keshav456mehta/LeetCode/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/keshav456mehta/LeetCode/tree/master/0232-implement-queue-using-stacks) |
 | [0303-range-sum-query-immutable](https://github.com/keshav456mehta/LeetCode/tree/master/0303-range-sum-query-immutable) |
@@ -551,4 +554,8 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/keshav456mehta/LeetCode/tree/master/0020-valid-parentheses) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/keshav456mehta/LeetCode/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
