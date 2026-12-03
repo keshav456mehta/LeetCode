@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/keshav456mehta/LeetCode/tree/master/0001-two-sum) |
 | [0056-merge-intervals](https://github.com/keshav456mehta/LeetCode/tree/master/0056-merge-intervals) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/keshav456mehta/LeetCode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/keshav456mehta/LeetCode/tree/master/0128-longest-consecutive-sequence) |
@@ -93,6 +94,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/keshav456mehta/LeetCode/tree/master/0001-two-sum) |
 | [0076-minimum-window-substring](https://github.com/keshav456mehta/LeetCode/tree/master/0076-minimum-window-substring) |
 | [0128-longest-consecutive-sequence](https://github.com/keshav456mehta/LeetCode/tree/master/0128-longest-consecutive-sequence) |
 | [0138-copy-list-with-random-pointer](https://github.com/keshav456mehta/LeetCode/tree/master/0138-copy-list-with-random-pointer) |
