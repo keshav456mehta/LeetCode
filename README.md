@@ -7,6 +7,7 @@
 | [0001-two-sum](https://github.com/keshav456mehta/LeetCode/tree/master/0001-two-sum) |
 | [0053-maximum-subarray](https://github.com/keshav456mehta/LeetCode/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/keshav456mehta/LeetCode/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/keshav456mehta/LeetCode/tree/master/0075-sort-colors) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/keshav456mehta/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/keshav456mehta/LeetCode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/keshav456mehta/LeetCode/tree/master/0128-longest-consecutive-sequence) |
@@ -289,6 +290,7 @@
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/keshav456mehta/LeetCode/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/keshav456mehta/LeetCode/tree/master/0075-sort-colors) |
 | [0147-insertion-sort-list](https://github.com/keshav456mehta/LeetCode/tree/master/0147-insertion-sort-list) |
 | [0148-sort-list](https://github.com/keshav456mehta/LeetCode/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/keshav456mehta/LeetCode/tree/master/0169-majority-element) |
@@ -353,6 +355,7 @@
 | [0005-longest-palindromic-substring](https://github.com/keshav456mehta/LeetCode/tree/master/0005-longest-palindromic-substring) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/keshav456mehta/LeetCode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0061-rotate-list](https://github.com/keshav456mehta/LeetCode/tree/master/0061-rotate-list) |
+| [0075-sort-colors](https://github.com/keshav456mehta/LeetCode/tree/master/0075-sort-colors) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/keshav456mehta/LeetCode/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0086-partition-list](https://github.com/keshav456mehta/LeetCode/tree/master/0086-partition-list) |
 | [0141-linked-list-cycle](https://github.com/keshav456mehta/LeetCode/tree/master/0141-linked-list-cycle) |
@@ -475,6 +478,7 @@
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/keshav456mehta/LeetCode/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/keshav456mehta/LeetCode/tree/master/0075-sort-colors) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -575,4 +579,8 @@
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/keshav456mehta/LeetCode/tree/master/0146-lru-cache) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/keshav456mehta/LeetCode/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
