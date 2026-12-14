@@ -136,6 +136,7 @@
 | [0005-longest-palindromic-substring](https://github.com/keshav456mehta/LeetCode/tree/master/0005-longest-palindromic-substring) |
 | [0020-valid-parentheses](https://github.com/keshav456mehta/LeetCode/tree/master/0020-valid-parentheses) |
 | [0076-minimum-window-substring](https://github.com/keshav456mehta/LeetCode/tree/master/0076-minimum-window-substring) |
+| [0125-valid-palindrome](https://github.com/keshav456mehta/LeetCode/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/keshav456mehta/LeetCode/tree/master/0344-reverse-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/keshav456mehta/LeetCode/tree/master/0424-longest-repeating-character-replacement) |
 | [0647-palindromic-substrings](https://github.com/keshav456mehta/LeetCode/tree/master/0647-palindromic-substrings) |
@@ -358,6 +359,7 @@
 | [0075-sort-colors](https://github.com/keshav456mehta/LeetCode/tree/master/0075-sort-colors) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/keshav456mehta/LeetCode/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0086-partition-list](https://github.com/keshav456mehta/LeetCode/tree/master/0086-partition-list) |
+| [0125-valid-palindrome](https://github.com/keshav456mehta/LeetCode/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/keshav456mehta/LeetCode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/keshav456mehta/LeetCode/tree/master/0142-linked-list-cycle-ii) |
 | [0143-reorder-list](https://github.com/keshav456mehta/LeetCode/tree/master/0143-reorder-list) |
