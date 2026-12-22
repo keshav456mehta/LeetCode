@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/keshav456mehta/LeetCode/tree/master/0001-two-sum) |
+| [0016-3sum-closest](https://github.com/keshav456mehta/LeetCode/tree/master/0016-3sum-closest) |
 | [0053-maximum-subarray](https://github.com/keshav456mehta/LeetCode/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/keshav456mehta/LeetCode/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/keshav456mehta/LeetCode/tree/master/0075-sort-colors) |
@@ -293,6 +294,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0016-3sum-closest](https://github.com/keshav456mehta/LeetCode/tree/master/0016-3sum-closest) |
 | [0056-merge-intervals](https://github.com/keshav456mehta/LeetCode/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/keshav456mehta/LeetCode/tree/master/0075-sort-colors) |
 | [0147-insertion-sort-list](https://github.com/keshav456mehta/LeetCode/tree/master/0147-insertion-sort-list) |
@@ -357,6 +359,7 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/keshav456mehta/LeetCode/tree/master/0005-longest-palindromic-substring) |
+| [0016-3sum-closest](https://github.com/keshav456mehta/LeetCode/tree/master/0016-3sum-closest) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/keshav456mehta/LeetCode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0061-rotate-list](https://github.com/keshav456mehta/LeetCode/tree/master/0061-rotate-list) |
 | [0075-sort-colors](https://github.com/keshav456mehta/LeetCode/tree/master/0075-sort-colors) |
