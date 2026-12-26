@@ -3,19 +3,21 @@ class Solution
 {
     public List<Integer> findDisappearedNumbers(int[] nums) 
     {
-        HashMap<Integer,Integer> map = new HashMap<>();
         List<Integer> ans = new ArrayList<>();
+        boolean[] visited = new boolean[nums.length + 1];
 
+        // Step 1: Mark present numbers
         for(int i = 0; i < nums.length; i++)
         {
-            map.put(nums[i], i);
+            visited[nums[i]] = true;
         }
 
-        for(int n = 1; n <= nums.length; n++)
+        // Step 2: Find missing numbers
+        for(int i = 1; i <= nums.length; i++)
         {
-            if(!map.containsKey(n))
+            if(!visited[i])
             {
-                ans.add(n);
+                ans.add(i);
             }
         }
 
